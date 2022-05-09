@@ -1,5 +1,3 @@
-# 模型部署
-
 推荐`export.py`查看完整参数
 
 ## 1.TorchScript
