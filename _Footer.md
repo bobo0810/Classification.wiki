@@ -1,6 +1,6 @@
 ## 文档
 
-* [最佳实践](https://github.com/bobo0810/Classification/wiki/%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5)
+* [最佳实践](https://github.com/bobo0810/Classification/wiki/%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5)⭐️
 
 * [模型部署](https://github.com/bobo0810/Classification/wiki/%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2)
 
