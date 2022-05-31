@@ -1,6 +1,7 @@
-## 最佳实践
+## 最佳实践⭐️
 
-* [分类任务](https://github.com/bobo0810/Classification/wiki/%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5)⭐️
+* [分类任务](https://github.com/bobo0810/Classification/wiki/%E5%88%86%E7%B1%BB%E4%BB%BB%E5%8A%A1)
+* [度量学习](https://github.com/bobo0810/Classification/wiki/%E5%BA%A6%E9%87%8F%E5%AD%A6%E4%B9%A0)
 
 
 
