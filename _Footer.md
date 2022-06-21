@@ -16,3 +16,7 @@
 ## 部署
 * [模型部署](https://github.com/bobo0810/Classification/wiki/%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2)
 
+## 额外工具
+
+* [度量学习: 获取类中心](https://github.com/bobo0810/Classification/wiki/%E5%BA%A6%E9%87%8F%E5%AD%A6%E4%B9%A0:-%E8%8E%B7%E5%8F%96%E7%B1%BB%E4%B8%AD%E5%BF%83)
+
