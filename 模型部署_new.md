@@ -103,7 +103,8 @@ python export.py --weights="xxx.pt" --torch2onnx --onnx2mnn
 ```
 - onnx2mnn  (可选)onnx是否转为mnn
 - mnn_fp16  (可选)保存为fp16模型
-- weightQuantBits  权值量化位宽可选2~8。此功能仅对conv等float32权值进行量化。仅优化模型大小, 加载模型后会解码为float32, 运行速度和float32模型一致。经内部测试8bit时精度基本无损, 模型大小减小4倍。default: 0, 即不进行权值量化。 注: mnn_fp16与weightQuantBits不能叠加使用
+- mnn_weight_quant  (可选)权值量化。模型文件减小4倍, 精度基本无损。
+> 注: fp16与weight_quant无法叠加使用
 
 控制台输出
 
