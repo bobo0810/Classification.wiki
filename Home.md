@@ -13,7 +13,7 @@
 * [自定义 图像预处理 | 损失函数 | 优化器 | 学习率调度器](https://github.com/bobo0810/Classification/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89-%E5%9B%BE%E5%83%8F%E9%A2%84%E5%A4%84%E7%90%86-%7C-%E6%8D%9F%E5%A4%B1%E5%87%BD%E6%95%B0-%7C-%E4%BC%98%E5%8C%96%E5%99%A8-%7C--%E5%AD%A6%E4%B9%A0%E7%8E%87%E8%B0%83%E5%BA%A6%E5%99%A8)
 
 ## 3. 部署
-* [模型部署](https://github.com/bobo0810/Classification/wiki/%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2)
+* [模型部署](https://github.com/bobo0810/Classification/wiki/%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2) 
 
 ## 4. 额外工具
 
