@@ -1,122 +1,35 @@
-推荐`export.py`查看完整参数
 
-## 一.TorchScript
 
 ```bash
-python export.py  --weights="xxx.pt"  --torch2script
+python export.py  --input_size "1,3,224,224"  --model_path="xxx.pt"  --convert xxx
 ```
+     
+1. 常规参数
 
-- torch2script       (可选)转为torchscript
-- script_gpu         (可选)导出GPU模型，默认CPU模型
-
-
-
-控制台输出
-
-```bash
-****************************
-TorchScript export success, saved as /xxx/mynet.torchscript
-
-****************************
-output_torch - output_script =  0.0
-```
-
-## 二. ONNX
-
-```bash
-python export.py  --weights="xxx.pt" --torch2onnx
-```
-
-- torch2onnx   (可选)转为onnx
-- dynamic      (可选)batch轴设为动态
+|  参数   | 含义  |
+|  ----  | ----  |
+| input_size  | 输入尺寸|
+| model_path  | 模型路径 |
+| convert  | 目标类型,可选torchscript, onnx, openvino, tensorrt, mnn |
 
 
+2. onnx专属
 
-控制台输出
+|  参数   | 含义  |
+|  ----  | ----  |
+| onnx_dynamic  | (可选)batch维度设为动态 |
 
-```bash
-****************************
-ONNX export success, saved as /xxx/mynet.onnx
-Visualize onnx with https://github.com/lutzroeder/netron.
+3. tensorrt专属
 
-****************************
-output_torch - output_onnx =  5.379319e-06
-```
-
-
-
-## 三. TensorRT
-
-注意：（1）传入的onnx模型必须固定尺度 （2）TensorRT版本>=8.0
-
-```bash
-python export.py --weights="xxx.pt" --torch2onnx --onnx2trt 
-```
-
-- onnx2trt  （可选）onnx是否转为tensorrt
-- trt_fp16   (可选）保存为fp16模型
+|   参数  | 含义  |
+|  ----  | ----  |
+| trt_fp16  | (可选)fp16模型 |
 
 
+4. mnn专属
 
-控制台输出
+|  mnn专属   | 含义  |
+|  ----  | ----  |
+| mnn_fp16  | (可选)fp16模型。模型将减小一半,精度基本无损 |
+| mnn_quant  | (可选)权值量化。模型文件减小4倍, 精度基本无损|
 
-```bash
-****************************
-ONNX export success, saved as /xxx/mynet.onnx
-Visualize onnx with https://github.com/lutzroeder/netron.
-
-****************************
-TensorRT export success, saved as /xxx/mynet.trt
-
-****************************
-output_torch - output_onnx =  5.379319e-06
-output_torch - output_trt =  8.6221844e-05
-```
-
-## 四. OpenVINO
-
-注意：传入的onnx模型必须固定尺度
-
-```bash
-python export.py --weights="xxx.pt" --torch2onnx --onnx2openvino 
-```
-
-- onnx2openvino  (可选)onnx是否转为openvino
-
-控制台输出
-
-```bash
-****************************
-ONNX export success, saved as /xxx/mynet.onnx
-Visualize onnx with https://github.com/lutzroeder/netron.
-
-****************************
-OpennVINO export success, saved as /xxx//mynet_openvino
-
-****************************
-output_torch - output_onnx =  4.3958426e-07
-output_torch - output_openvino =  1.0170043e-06
-```
-## 五. MNN
-```bash
-python export.py --weights="xxx.pt" --torch2onnx --onnx2mnn
-```
-- onnx2mnn  (可选)onnx是否转为mnn
-- mnn_fp16  (可选)保存为fp16模型
-- mnn_weight_quant  (可选)权值量化。模型文件减小4倍, 精度基本无损。
-> 注: fp16与weight_quant无法叠加使用
-
-控制台输出
-
-```bash
-****************************
-ONNX export success, saved as /xxx/mynet.onnx
-Visualize onnx with https://github.com/lutzroeder/netron.
-
-****************************
-MNN export success, saved as /xxx/mynet.mnn
-
-****************************
-output_torch - output_onnx =  2.1457672e-06
-output_torch - output_mnn =  1.0728836059570312e-06
-```
