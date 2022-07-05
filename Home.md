@@ -30,7 +30,7 @@
 
 * [分类任务](https://github.com/bobo0810/Classification/wiki/%E5%88%86%E7%B1%BB%E4%BB%BB%E5%8A%A1)
 * [度量学习](https://github.com/bobo0810/Classification/wiki/%E5%BA%A6%E9%87%8F%E5%AD%A6%E4%B9%A0)
-* [进阶配置](https://github.com/bobo0810/Classification/wiki/%E8%BF%9B%E9%98%B6%E9%85%8D%E7%BD%AE): 开启 混合精度|梯度积累|梯度裁剪|自动通道剪枝
+* [进阶配置](https://github.com/bobo0810/Classification/wiki/%E8%BF%9B%E9%98%B6%E9%85%8D%E7%BD%AE): 启用 混合精度 | 梯度积累 | 梯度裁剪 | 自动通道剪枝
 > 
 
 
