@@ -36,4 +36,5 @@ python export.py  --input_size "1,3,224,224"  --model_path="xxx.pt"  --convert x
 |  ----  | ----  |
 | mnn_fp16  | (可选)fp16模型。模型将减小一半,精度基本无损 |
 | mnn_quant  | (可选)权值量化。模型文件减小4倍, 精度基本无损|
+| mnn_bin  | (可选)自动剪枝训练生成的压缩文件。模型文件减小6倍, 精度基本无损|
 
